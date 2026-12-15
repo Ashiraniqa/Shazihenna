@@ -44,7 +44,7 @@ export function SectionHeading({
           <p
             className={cn(
               "text-[10px] font-medium uppercase tracking-[0.38em]",
-              isDark ? "text-gold-deep" : "text-gold-light",
+              isDark ? "text-gold" : "text-gold-light",
             )}
           >
             {eyebrow}
@@ -56,8 +56,7 @@ export function SectionHeading({
       <Reveal delay={0.08}>
         <h2
           className={cn(
-            "mt-4 text-4xl leading-[1.02] sm:text-5xl lg:text-[3.4rem]",
-            isDark ? "text-forest-deep" : "text-cream",
+            "mt-4 text-4xl leading-[1.02] text-parchment sm:text-5xl lg:text-[3.4rem]",
             titleClassName,
           )}
         >
@@ -83,7 +82,7 @@ export function SectionHeading({
           <p
             className={cn(
               "mt-6 text-base leading-relaxed sm:text-lg",
-              isDark ? "text-muted" : "text-cream/70",
+              isDark ? "text-muted/95" : "text-parchment/80",
               align === "center" ? "mx-auto max-w-xl" : "max-w-xl",
             )}
           >

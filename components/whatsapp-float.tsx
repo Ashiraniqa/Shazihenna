@@ -32,10 +32,10 @@ export function WhatsAppFloat() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Chat with ${siteConfig.name} on WhatsApp`}
-            className="group relative flex items-center gap-0 rounded-full bg-[#1f7a52] p-3.5 text-white shadow-[0_18px_40px_-18px_rgba(5,38,29,0.8)] transition-all duration-300 hover:bg-[#176142] sm:hover:gap-2.5 sm:hover:pr-5"
+            className="group relative flex items-center gap-0 rounded-full bg-forest p-3.5 text-parchment shadow-[0_18px_40px_-18px_rgba(0,0,0,0.45)] transition-all duration-300 hover:bg-forest-mid sm:hover:gap-2.5 sm:hover:pr-5"
           >
             <span
-              className="absolute inset-0 rounded-full bg-[#1f7a52]/30 animate-ping motion-reduce:animate-none"
+              className="absolute inset-0 rounded-full bg-forest-mid/35 animate-ping motion-reduce:animate-none"
               aria-hidden="true"
             />
             <span className="relative grid h-6 w-6 place-items-center">

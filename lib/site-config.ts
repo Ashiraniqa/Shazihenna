@@ -108,13 +108,13 @@ export const siteConfig = {
 };
 
 export const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Pricing", href: "#pricing" },
-  { label: "Books", href: "#books" },
-  { label: "Offers", href: "#offers" },
-  { label: "FAQ", href: "#faq" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/about" },
+  { label: "Gallery", href: "/about/gallery" },
+  { label: "Pricing", href: "/pricing" },
+  { label: "Books", href: "/pricing/books" },
+  { label: "Offers", href: "/offers" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export const specialties = [
@@ -295,16 +295,6 @@ export const books: BookConfig[] = [
     price: 2400,
     pages: 40,
     cover: "gold",
-  },
-  {
-    id: "everyday-mehndi",
-    title: "Everyday Mehndi",
-    subtitle: "32 minimal designs",
-    description:
-      "Fine-line vines, cuffs, finger details and quick party designs for the modern mehndi lover.",
-    price: 1900,
-    pages: 32,
-    cover: "rose",
   },
 ];
 

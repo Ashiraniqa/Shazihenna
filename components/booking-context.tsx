@@ -2,7 +2,7 @@
 
 import { createContext, useCallback, useContext, useMemo, useState } from "react";
 import type { ReactNode } from "react";
-import { scrollToId } from "@/lib/utils";
+import { useRouter } from "next/navigation";
 
 type BookingContextValue = {
   selectedPackageId: string;
@@ -14,11 +14,12 @@ const BookingContext = createContext<BookingContextValue | null>(null);
 
 export function BookingProvider({ children }: { children: ReactNode }) {
   const [selectedPackageId, setSelectedPackageId] = useState("");
+  const router = useRouter();
 
   const selectPackage = useCallback((packageId: string) => {
     setSelectedPackageId(packageId);
-    window.setTimeout(() => scrollToId("booking"), 60);
-  }, []);
+    router.push(`/pricing?package=${encodeURIComponent(packageId)}#booking`);
+  }, [router]);
 
   const clearSelection = useCallback(() => setSelectedPackageId(""), []);
 

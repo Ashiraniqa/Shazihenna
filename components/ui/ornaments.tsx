@@ -7,7 +7,7 @@ export function OrnamentDivider({
   className?: string;
   tone?: "dark" | "light";
 }) {
-  const line = tone === "light" ? "bg-cream/30" : "bg-gold/45";
+  const line = tone === "light" ? "bg-parchment/30" : "bg-gold/45";
   const dot = tone === "light" ? "bg-gold-light" : "bg-gold";
 
   return (

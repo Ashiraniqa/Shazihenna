@@ -54,7 +54,7 @@ export function Testimonials() {
   return (
     <section
       id="testimonials"
-      className="relative overflow-hidden bg-forest text-cream"
+      className="relative overflow-hidden bg-forest text-parchment"
       aria-labelledby="testimonials-heading"
     >
       <div
@@ -87,20 +87,20 @@ export function Testimonials() {
                 the <em className="gold-text italic">mehndi chair.</em>
               </h2>
               <OrnamentDivider tone="light" className="mt-6" />
-              <p className="mt-6 text-sm leading-relaxed text-cream/60">
+              <p className="mt-6 text-sm leading-relaxed text-parchment/78">
                 Brides, sisters, mothers and friends — a few of the hands I have had the joy of
                 decorating over the years.
               </p>
 
-              <div className="mt-8 flex items-center gap-5 border-t border-cream/10 pt-6">
+              <div className="mt-8 flex items-center gap-5 border-t border-parchment/10 pt-6">
                 <div className="flex items-center gap-1">
                   {Array.from({ length: 5 }).map((_, index) => (
                     <Star key={index} className="h-3.5 w-3.5 fill-gold text-gold" strokeWidth={0} />
                   ))}
                 </div>
                 <div>
-                  <p className="font-display text-xl leading-none text-cream">5.0 average</p>
-                  <p className="mt-1 text-[9px] uppercase tracking-[0.2em] text-cream/40">
+                  <p className="font-display text-xl leading-none text-parchment">5.0 average</p>
+                  <p className="mt-1 text-[9px] uppercase tracking-[0.2em] text-parchment/60">
                     From 600+ happy hands
                   </p>
                 </div>
@@ -139,7 +139,7 @@ export function Testimonials() {
               }}
               className="relative"
             >
-              <div className="testimonial-shadow relative overflow-hidden rounded-[1.5rem] border border-gold/25 bg-ivory p-7 text-ink sm:p-10">
+              <div className="testimonial-shadow relative overflow-hidden rounded-[1.5rem] border border-gold/25 bg-ivory p-7 text-parchment sm:p-10">
                 <Quote
                   className="absolute right-7 top-7 h-12 w-12 text-gold/20"
                   strokeWidth={1}
@@ -159,20 +159,20 @@ export function Testimonials() {
                         {Array.from({ length: testimonial.rating }).map((_, index) => (
                           <Star
                             key={index}
-                            className="h-3 w-3 fill-gold-deep text-gold-deep"
+                            className="h-3 w-3 fill-gold-deep text-gold"
                             strokeWidth={0}
                           />
                         ))}
                       </div>
-                      <blockquote className="mt-4 font-display text-2xl leading-[1.32] text-forest-deep sm:text-[1.75rem]">
+                      <blockquote className="mt-4 font-display text-2xl leading-[1.32] text-parchment sm:text-[1.75rem]">
                         “{testimonial.quote}”
                       </blockquote>
-                      <figcaption className="mt-auto flex items-center gap-3 border-t border-forest/10 pt-5">
-                        <span className="grid h-10 w-10 place-items-center rounded-full border border-gold/30 bg-gold/10 font-display text-sm text-gold-deep">
+                      <figcaption className="mt-auto flex items-center gap-3 border-t border-gold/15 pt-5">
+                        <span className="grid h-10 w-10 place-items-center rounded-full border border-gold/30 bg-gold/10 font-display text-sm text-gold">
                           {initials(testimonial.name)}
                         </span>
                         <div>
-                          <p className="text-[12px] font-medium text-forest-deep">{testimonial.name}</p>
+                          <p className="text-[12px] font-medium text-parchment">{testimonial.name}</p>
                           <p className="mt-0.5 text-[8px] uppercase tracking-[0.18em] text-muted">
                             {testimonial.event}
                           </p>
@@ -182,9 +182,9 @@ export function Testimonials() {
                   </AnimatePresence>
                 </div>
 
-                <div className="mt-7 flex items-center justify-between gap-4 border-t border-forest/10 pt-5">
+                <div className="mt-7 flex items-center justify-between gap-4 border-t border-gold/15 pt-5">
                   <div className="flex items-center gap-3">
-                    <span className="font-display text-lg text-forest-deep">
+                    <span className="font-display text-lg text-parchment">
                       {String(active + 1).padStart(2, "0")}
                     </span>
                     <span className="h-px w-6 bg-forest/20" />
@@ -199,7 +199,7 @@ export function Testimonials() {
                         type="button"
                         onClick={() => setPaused((value) => !value)}
                         aria-label={paused ? "Play testimonial slideshow" : "Pause testimonial slideshow"}
-                        className="grid h-9 w-9 place-items-center rounded-full border border-forest/15 text-forest/60 transition-colors hover:border-gold hover:text-gold-deep"
+                        className="grid h-9 w-9 place-items-center rounded-full border border-gold/20 text-parchment/82 transition-colors hover:border-gold hover:text-gold-light"
                       >
                         {paused ? (
                           <Play className="h-3.5 w-3.5" strokeWidth={1.6} />
@@ -212,7 +212,7 @@ export function Testimonials() {
                       type="button"
                       onClick={goPrev}
                       aria-label="Previous testimonial"
-                      className="grid h-9 w-9 place-items-center rounded-full border border-forest/15 text-forest/60 transition-colors hover:border-gold hover:text-gold-deep"
+                      className="grid h-9 w-9 place-items-center rounded-full border border-gold/20 text-parchment/82 transition-colors hover:border-gold hover:text-gold-light"
                     >
                       <ChevronLeft className="h-4 w-4" strokeWidth={1.5} />
                     </button>
@@ -220,7 +220,7 @@ export function Testimonials() {
                       type="button"
                       onClick={goNext}
                       aria-label="Next testimonial"
-                      className="grid h-9 w-9 place-items-center rounded-full border border-forest/15 text-forest/60 transition-colors hover:border-gold hover:text-gold-deep"
+                      className="grid h-9 w-9 place-items-center rounded-full border border-gold/20 text-parchment/82 transition-colors hover:border-gold hover:text-gold-light"
                     >
                       <ChevronRight className="h-4 w-4" strokeWidth={1.5} />
                     </button>
@@ -239,7 +239,7 @@ export function Testimonials() {
                     onClick={() => goTo(index)}
                     className={cn(
                       "h-1 rounded-full transition-all duration-300",
-                      index === active ? "w-8 bg-gold" : "w-3 bg-cream/20 hover:bg-cream/40",
+                      index === active ? "w-8 bg-gold" : "w-3 bg-parchment/20 hover:bg-parchment/40",
                     )}
                   />
                 ))}

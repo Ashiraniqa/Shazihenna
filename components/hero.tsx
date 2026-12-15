@@ -43,14 +43,14 @@ export function Hero() {
           >
             <motion.div variants={item} className="flex items-center gap-3">
               <span className="h-px w-10 bg-gold/70" />
-              <p className="text-[10px] font-medium uppercase tracking-[0.38em] text-gold-deep">
+              <p className="text-[10px] font-medium uppercase tracking-[0.38em] text-gold">
                 {siteConfig.city} · Since 2018
               </p>
             </motion.div>
 
             <motion.h1
               variants={item}
-              className="mt-6 text-[3.4rem] leading-[0.94] tracking-[-0.01em] text-forest-deep sm:text-[4.6rem] lg:text-[5.2rem] xl:text-[5.9rem]"
+              className="mt-6 text-[3.4rem] leading-[0.94] tracking-[-0.01em] text-parchment sm:text-[4.6rem] lg:text-[5.2rem] xl:text-[5.9rem]"
             >
               The art of
               <br />
@@ -67,8 +67,8 @@ export function Hero() {
 
             <motion.div variants={item} className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
-                href="#booking"
-                className="group inline-flex items-center justify-center gap-2 rounded-full bg-forest px-7 py-4 text-[11px] font-medium uppercase tracking-[0.22em] text-cream transition-all hover:bg-forest-deep hover:shadow-luxe"
+                href="/pricing#booking"
+                className="group inline-flex items-center justify-center gap-2 rounded-full bg-forest px-7 py-4 text-[11px] font-medium uppercase tracking-[0.22em] text-parchment transition-all hover:bg-forest-mid hover:shadow-luxe"
               >
                 Book your session
                 <ArrowRight
@@ -77,8 +77,8 @@ export function Hero() {
                 />
               </a>
               <a
-                href="#gallery"
-                className="group inline-flex items-center justify-center gap-2 rounded-full border border-forest/20 px-7 py-4 text-[11px] font-medium uppercase tracking-[0.22em] text-forest transition-colors hover:border-gold hover:text-gold-deep"
+                href="/about/gallery"
+                className="group inline-flex items-center justify-center gap-2 rounded-full border border-gold/35 px-7 py-4 text-[11px] font-medium uppercase tracking-[0.22em] text-parchment transition-colors hover:border-gold hover:bg-gold/10 hover:text-gold-light"
               >
                 Explore the gallery
                 <ArrowDown
@@ -94,17 +94,17 @@ export function Hero() {
                 { icon: Sparkles, label: "Bridal specialist" },
                 { icon: MapPin, label: `${siteConfig.city} & beyond` },
               ].map(({ icon: Icon, label }) => (
-                <span key={label} className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-ink/60">
-                  <Icon className="h-3.5 w-3.5 text-gold-deep" strokeWidth={1.5} />
+                <span key={label} className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-parchment/75">
+                  <Icon className="h-3.5 w-3.5 text-gold" strokeWidth={1.5} />
                   {label}
                 </span>
               ))}
             </motion.div>
 
-            <motion.div variants={item} className="mt-10 flex flex-wrap items-end gap-8 border-t border-forest/10 pt-7">
+            <motion.div variants={item} className="mt-10 flex flex-wrap items-end gap-8 border-t border-gold/20 pt-7">
               {siteConfig.heroStats.map((stat) => (
                 <div key={stat.label}>
-                  <p className="font-display text-3xl text-forest-deep">{stat.value}</p>
+                  <p className="font-display text-3xl text-parchment">{stat.value}</p>
                   <p className="mt-1 text-[9px] font-medium uppercase tracking-[0.28em] text-muted">
                     {stat.label}
                   </p>
@@ -145,11 +145,11 @@ export function Hero() {
                     <p className="text-[9px] font-medium uppercase tracking-[0.32em] text-gold-light">
                       Bridal · Editorial
                     </p>
-                    <p className="mt-1 font-display text-2xl italic text-cream">
+                    <p className="mt-1 font-display text-2xl italic text-parchment">
                       The Emerald Bride
                     </p>
                   </div>
-                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-cream/30 text-gold-light">
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-parchment/30 text-gold-light">
                     <LogoMark className="h-6 w-6" />
                   </span>
                 </div>
@@ -167,7 +167,7 @@ export function Hero() {
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75" />
                     <span className="relative inline-flex h-2 w-2 rounded-full bg-gold-deep" />
                   </span>
-                  <p className="text-[9px] font-medium uppercase tracking-[0.24em] text-forest">
+                  <p className="text-[9px] font-medium uppercase tracking-[0.24em] text-parchment">
                     Bridal bookings open
                   </p>
                 </div>
@@ -180,12 +180,12 @@ export function Hero() {
               duration={9}
               distance={14}
             >
-              <div className="flex items-center gap-3 rounded-2xl border border-forest/10 bg-cream/95 px-4 py-3 shadow-card backdrop-blur">
+              <div className="flex items-center gap-3 rounded-2xl border border-gold/15 bg-ivory/95 px-4 py-3 shadow-card backdrop-blur">
                 <span className="grid h-9 w-9 place-items-center rounded-full bg-forest text-gold-light">
                   <Star className="h-4 w-4" strokeWidth={1.5} />
                 </span>
                 <div>
-                  <p className="font-display text-xl leading-none text-forest-deep">600+</p>
+                  <p className="font-display text-xl leading-none text-parchment">600+</p>
                   <p className="mt-1 text-[8px] font-medium uppercase tracking-[0.22em] text-muted">
                     Happy hands
                   </p>
@@ -193,7 +193,7 @@ export function Hero() {
               </div>
             </Float>
 
-            <p className="absolute -bottom-8 right-4 font-script text-2xl text-gold-deep/80 hidden sm:block">
+            <p className="absolute -bottom-8 right-4 font-script text-2xl text-gold/80 hidden sm:block">
               made by hand
             </p>
           </div>
@@ -204,13 +204,13 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="marquee relative overflow-hidden border-y border-forest/15 bg-forest-deep py-4">
+      <div className="marquee relative overflow-hidden border-y border-gold/20 bg-forest-deep py-4">
         <div className="marquee-track flex w-max items-center gap-10">
           {[0, 1].map((copy) => (
             <div key={copy} className="flex items-center gap-10" aria-hidden={copy === 1}>
               {siteConfig.marquee.map((entry) => (
                 <span key={`${copy}-${entry}`} className="flex items-center gap-10">
-                  <span className="whitespace-nowrap font-display text-lg italic tracking-wide text-cream/85">
+                  <span className="whitespace-nowrap font-display text-lg italic tracking-wide text-parchment/85">
                     {entry}
                   </span>
                   <span className="h-1.5 w-1.5 rotate-45 bg-gold/70" />

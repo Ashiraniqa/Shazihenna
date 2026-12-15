@@ -9,27 +9,27 @@ import { bookOrderMessage, cn, formatPKR, whatsappUrl } from "@/lib/utils";
 const coverStyles = {
   emerald: {
     background: "bg-gradient-to-br from-forest via-[#104b39] to-forest-deep",
-    text: "text-cream",
-    muted: "text-cream/55",
+    text: "text-parchment",
+    muted: "text-parchment/72",
     accent: "text-gold-light",
     line: "border-gold-light/25",
     ornament: "text-gold-light/45",
   },
   gold: {
     background: "bg-gradient-to-br from-[#d8bd86] via-[#c3a05c] to-[#9d7a37]",
-    text: "text-forest-deep",
-    muted: "text-forest/55",
-    accent: "text-forest-deep",
-    line: "border-forest/20",
-    ornament: "text-forest/25",
+    text: "text-parchment",
+    muted: "text-parchment/78",
+    accent: "text-parchment",
+    line: "border-gold/25",
+    ornament: "text-parchment/45",
   },
   rose: {
     background: "bg-gradient-to-br from-[#e4d4cc] via-[#cbb0a6] to-[#a98b80]",
-    text: "text-forest-deep",
-    muted: "text-forest/55",
-    accent: "text-forest-deep",
-    line: "border-forest/20",
-    ornament: "text-forest/25",
+    text: "text-parchment",
+    muted: "text-parchment/78",
+    accent: "text-parchment",
+    line: "border-gold/25",
+    ornament: "text-parchment/45",
   },
 } as const;
 
@@ -95,39 +95,39 @@ export function Books() {
           eyebrow="Henna practice books"
           title="Take the designs"
           accent="home."
-          description="Three printed collections of hand-drawn motifs, made for practice, inspiration and building your own signature style."
+          description="Two printed collections of hand-drawn motifs, made for practice, inspiration and building your own signature style."
         />
 
-        <div className="mt-14 grid gap-12 sm:gap-8 lg:grid-cols-3">
+        <div className="mt-14 grid gap-12 sm:gap-8 md:grid-cols-2 lg:mx-auto lg:max-w-5xl">
           {books.map((book, index) => (
             <Reveal key={book.id} delay={index * 0.08}>
               <article className="group flex h-full flex-col text-center">
                 <BookCover book={book} index={index} />
 
                 <div className="mt-8 flex flex-1 flex-col">
-                  <p className="text-[9px] font-medium uppercase tracking-[0.28em] text-gold-deep">
+                  <p className="text-[9px] font-medium uppercase tracking-[0.28em] text-gold">
                     {book.subtitle}
                   </p>
-                  <h3 className="mt-2 font-display text-3xl text-forest-deep">{book.title}</h3>
+                  <h3 className="mt-2 font-display text-3xl text-parchment">{book.title}</h3>
                   <p className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-muted">
                     {book.description}
                   </p>
 
-                  <div className="mt-5 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[0.16em] text-ink/50">
+                  <div className="mt-5 flex items-center justify-center gap-3 text-[10px] uppercase tracking-[0.16em] text-parchment/65">
                     <span className="inline-flex items-center gap-1.5">
-                      <BookOpen className="h-3.5 w-3.5 text-gold-deep" strokeWidth={1.5} />
+                      <BookOpen className="h-3.5 w-3.5 text-gold" strokeWidth={1.5} />
                       {book.pages} pages
                     </span>
-                    <span className="h-3 w-px bg-forest/15" />
+                    <span className="h-3 w-px bg-gold/15" />
                     <span>Printed edition</span>
                   </div>
 
                   <div className="mt-auto">
                     <div className="mt-5 flex items-center justify-center gap-3">
-                      <span className="font-display text-2xl text-forest-deep">
+                      <span className="font-display text-2xl text-parchment">
                         {formatPKR(book.price)}
                       </span>
-                      <span className="rounded-full border border-gold/30 px-2.5 py-1 text-[8px] uppercase tracking-[0.18em] text-gold-deep">
+                      <span className="rounded-full border border-gold/30 px-2.5 py-1 text-[8px] uppercase tracking-[0.18em] text-gold">
                         {index === 0 ? "Bestseller" : "New collection"}
                       </span>
                     </div>
@@ -136,7 +136,7 @@ export function Books() {
                       href={whatsappUrl(bookOrderMessage(book.title, book.price))}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group/btn mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full border border-forest/20 bg-cream px-5 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-forest transition-colors hover:border-forest hover:bg-forest hover:text-cream"
+                      className="group/btn mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full border border-gold/25 bg-ivory px-5 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-parchment transition-colors hover:border-gold hover:bg-forest-mid hover:text-parchment"
                     >
                       <WhatsAppIcon className="h-4 w-4" />
                       Order on WhatsApp
@@ -152,7 +152,7 @@ export function Books() {
           ))}
         </div>
 
-        <div className="mt-14 flex flex-col items-center gap-4 border-t border-forest/10 pt-8 text-center">
+        <div className="mt-14 flex flex-col items-center gap-4 border-t border-gold/15 pt-8 text-center">
           <OrnamentDivider />
           <p className="max-w-xl text-[11px] leading-relaxed text-muted">
             Printed books are dispatched across Pakistan. Delivery, availability and payment are
@@ -165,7 +165,7 @@ export function Books() {
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[10px] font-medium uppercase tracking-[0.2em] text-gold-deep underline decoration-gold/40 underline-offset-4 transition-colors hover:text-forest"
+            className="text-[10px] font-medium uppercase tracking-[0.2em] text-gold underline decoration-gold/40 underline-offset-4 transition-colors hover:text-parchment"
           >
             Ask which book is right for you
           </a>

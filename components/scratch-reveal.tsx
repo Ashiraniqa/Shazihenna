@@ -212,7 +212,7 @@ export function ScratchReveal() {
   };
 
   return (
-    <section id="surprise" className="relative overflow-hidden bg-forest-deep text-cream">
+    <section id="surprise" className="relative overflow-hidden bg-forest-deep text-parchment">
       <div
         className="pointer-events-none absolute inset-0 opacity-[0.16]"
         aria-hidden="true"
@@ -239,7 +239,7 @@ export function ScratchReveal() {
               is <em className="gold-text italic">waiting.</em>
             </h2>
             <OrnamentDivider tone="light" className="mt-6" />
-            <p className="mt-6 text-sm leading-relaxed text-cream/60 sm:text-[15px]">
+            <p className="mt-6 text-sm leading-relaxed text-parchment/78 sm:text-[15px]">
               {scratchOffer.description}
             </p>
 
@@ -249,7 +249,7 @@ export function ScratchReveal() {
                 { icon: Gift, text: "Claim it on WhatsApp when you book your first session." },
                 { icon: WhatsAppIcon, text: "No payment or sign-up needed to scratch." },
               ].map((item) => (
-                <li key={item.text} className="flex items-start gap-3 text-[13px] text-cream/70">
+                <li key={item.text} className="flex items-start gap-3 text-[13px] text-parchment/85">
                   <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full border border-gold/30 text-gold-light">
                     <item.icon className="h-3.5 w-3.5" strokeWidth={1.5} />
                   </span>
@@ -258,7 +258,7 @@ export function ScratchReveal() {
               ))}
             </ul>
 
-            <p className="mt-8 border-l border-gold/30 pl-4 font-display text-lg italic leading-relaxed text-cream/55">
+            <p className="mt-8 border-l border-gold/30 pl-4 font-display text-lg italic leading-relaxed text-parchment/72">
               “The best gifts are the ones you uncover slowly.”
             </p>
           </div>
@@ -299,22 +299,22 @@ export function ScratchReveal() {
                     transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
                   >
                     <p className="font-script text-2xl text-gold-light">A hidden gift</p>
-                    <p className="mt-3 font-display text-4xl leading-none text-cream sm:text-5xl">
+                    <p className="mt-3 font-display text-4xl leading-none text-parchment sm:text-5xl">
                       {scratchOffer.reward}
                     </p>
                     <div className="mx-auto mt-4 h-px w-12 bg-gold/40" />
-                    <p className="mx-auto mt-4 max-w-[15rem] text-[11px] leading-relaxed text-cream/65">
+                    <p className="mx-auto mt-4 max-w-[15rem] text-[11px] leading-relaxed text-parchment/82">
                       {scratchOffer.rewardDetail}
                     </p>
                     <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2">
-                      <span className="text-[8px] uppercase tracking-[0.2em] text-cream/50">Code</span>
+                      <span className="text-[8px] uppercase tracking-[0.2em] text-parchment/50">Code</span>
                       <span className="text-[11px] font-medium tracking-[0.24em] text-gold-light">
                         {scratchOffer.code}
                       </span>
                     </div>
                   </motion.div>
 
-                  <p className="text-[7px] font-medium uppercase tracking-[0.34em] text-cream/35">
+                  <p className="text-[7px] font-medium uppercase tracking-[0.34em] text-parchment/55">
                     One gift per guest · Session value applies
                   </p>
                 </div>
@@ -363,13 +363,13 @@ export function ScratchReveal() {
               </div>
             </div>
 
-            <div className="mx-auto mt-5 h-1 w-full max-w-xs overflow-hidden rounded-full bg-cream/10">
+            <div className="mx-auto mt-5 h-1 w-full max-w-xs overflow-hidden rounded-full bg-parchment/10">
               <div
                 className="h-full rounded-full bg-gradient-to-r from-gold-deep via-gold-light to-gold transition-[width] duration-200"
                 style={{ width: `${Math.max(progress * 100, started ? 4 : 0)}%` }}
               />
             </div>
-            <p className="mt-2 text-center text-[9px] uppercase tracking-[0.22em] text-cream/35">
+            <p className="mt-2 text-center text-[9px] uppercase tracking-[0.22em] text-parchment/55">
               {revealed ? "Reward revealed" : started ? "Keep scratching" : "Gold foil sealed"}
             </p>
 
@@ -387,7 +387,7 @@ export function ScratchReveal() {
                       href={whatsappUrl(offerMessage(`${scratchOffer.title} reward`, scratchOffer.code))}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex w-full max-w-xs items-center justify-center gap-2 rounded-full bg-gold px-6 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-forest-deep transition-colors hover:bg-gold-light"
+                      className="inline-flex w-full max-w-xs items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-parchment transition-colors hover:bg-forest-mid"
                     >
                       <WhatsAppIcon className="h-4 w-4" />
                       Claim on WhatsApp
@@ -395,7 +395,7 @@ export function ScratchReveal() {
                     <button
                       type="button"
                       onClick={handleReset}
-                      className="inline-flex items-center gap-1.5 text-[9px] uppercase tracking-[0.18em] text-cream/40 transition-colors hover:text-gold-light"
+                      className="inline-flex items-center gap-1.5 text-[9px] uppercase tracking-[0.18em] text-parchment/60 transition-colors hover:text-gold-light"
                     >
                       <RotateCcw className="h-3 w-3" strokeWidth={1.6} />
                       Seal it again
@@ -408,7 +408,7 @@ export function ScratchReveal() {
                     onClick={handleReveal}
                     initial={false}
                     exit={{ opacity: 0 }}
-                    className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.2em] text-cream/55 transition-colors hover:border-gold/60 hover:text-gold-light"
+                    className="inline-flex items-center gap-2 rounded-full border border-parchment/20 px-5 py-2.5 text-[9px] font-medium uppercase tracking-[0.2em] text-parchment/72 transition-colors hover:border-gold/60 hover:text-gold-light"
                   >
                     <Gift className="h-3.5 w-3.5" strokeWidth={1.5} />
                     Reveal without scratching

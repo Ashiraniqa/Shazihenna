@@ -70,7 +70,7 @@ export function GalleryLightbox({ items, index, onClose, onIndexChange }: Galler
               onClick={onClose}
               aria-label="Close gallery"
               ref={closeRef}
-              className="absolute right-4 top-4 z-20 grid h-10 w-10 place-items-center rounded-full border border-cream/25 bg-forest-deep/80 text-cream backdrop-blur transition-colors hover:border-gold hover:text-gold-light"
+              className="absolute right-4 top-4 z-20 grid h-10 w-10 place-items-center rounded-full border border-parchment/25 bg-forest-deep/80 text-parchment backdrop-blur transition-colors hover:border-gold hover:text-gold-light"
             >
               <X className="h-4 w-4" strokeWidth={1.6} />
             </button>
@@ -102,8 +102,8 @@ export function GalleryLightbox({ items, index, onClose, onIndexChange }: Galler
                 <p className="text-[10px] font-medium uppercase tracking-[0.32em] text-gold-light">
                   {item.category}
                 </p>
-                <h3 className="mt-3 font-display text-3xl text-cream">{item.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-cream/60">{item.alt}</p>
+                <h3 className="mt-3 font-display text-3xl text-parchment">{item.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-parchment/78">{item.alt}</p>
               </div>
 
               <div className="mt-8">
@@ -112,12 +112,12 @@ export function GalleryLightbox({ items, index, onClose, onIndexChange }: Galler
                     type="button"
                     onClick={() => onIndexChange((index - 1 + items.length) % items.length)}
                     aria-label="Previous design"
-                    className="grid h-11 w-11 place-items-center rounded-full border border-cream/20 text-cream transition-colors hover:border-gold hover:text-gold-light"
+                    className="grid h-11 w-11 place-items-center rounded-full border border-parchment/20 text-parchment transition-colors hover:border-gold hover:text-gold-light"
                   >
                     <ChevronLeft className="h-5 w-5" strokeWidth={1.4} />
                   </button>
 
-                  <p className="font-display text-lg text-cream/70">
+                  <p className="font-display text-lg text-parchment/85">
                     {String(index + 1).padStart(2, "0")}
                     <span className="mx-1 text-gold/60">/</span>
                     {String(items.length).padStart(2, "0")}
@@ -127,7 +127,7 @@ export function GalleryLightbox({ items, index, onClose, onIndexChange }: Galler
                     type="button"
                     onClick={() => onIndexChange((index + 1) % items.length)}
                     aria-label="Next design"
-                    className="grid h-11 w-11 place-items-center rounded-full border border-cream/20 text-cream transition-colors hover:border-gold hover:text-gold-light"
+                    className="grid h-11 w-11 place-items-center rounded-full border border-parchment/20 text-parchment transition-colors hover:border-gold hover:text-gold-light"
                   >
                     <ChevronRight className="h-5 w-5" strokeWidth={1.4} />
                   </button>

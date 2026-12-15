@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, Jost, Pinyon_Script } from "next/font/google";
+import { SiteShell } from "@/components/site-shell";
 import { siteConfig } from "@/lib/site-config";
 import "./globals.css";
 
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#faf5ea",
+  themeColor: "#171B19",
   width: "device-width",
   initialScale: 1,
 };
@@ -65,7 +66,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       data-scroll-behavior="smooth"
       className={`${cormorant.variable} ${jost.variable} ${pinyon.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-cream text-ink">{children}</body>
+      <body className="min-h-full bg-cream text-ink">
+        <SiteShell>{children}</SiteShell>
+      </body>
     </html>
   );
 }

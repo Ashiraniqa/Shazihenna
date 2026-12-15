@@ -34,12 +34,12 @@ export function Pricing() {
                 className={cn(
                   "relative flex h-full flex-col rounded-[1.5rem] border p-6 transition-all duration-500 hover:-translate-y-1.5 sm:p-7",
                   pkg.popular
-                    ? "border-gold/50 bg-forest text-cream shadow-luxe xl:-translate-y-3 xl:hover:-translate-y-4"
-                    : "border-forest/10 bg-ivory/80 text-ink hover:border-gold/45 hover:shadow-card",
+                    ? "border-gold/50 bg-forest text-parchment shadow-luxe xl:-translate-y-3 xl:hover:-translate-y-4"
+                    : "border-gold/15 bg-ivory/80 text-parchment hover:border-gold/45 hover:shadow-card",
                 )}
               >
                 {pkg.popular ? (
-                  <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-gold px-3.5 py-1.5 text-[8px] font-semibold uppercase tracking-[0.22em] text-forest-deep">
+                  <span className="absolute -top-3 left-1/2 inline-flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full bg-gold px-3.5 py-1.5 text-[8px] font-semibold uppercase tracking-[0.22em] text-[#171B19]">
                     <Crown className="h-3 w-3" strokeWidth={1.7} />
                     Most requested
                   </span>
@@ -50,7 +50,7 @@ export function Pricing() {
                     <p
                       className={cn(
                         "text-[9px] font-medium uppercase tracking-[0.28em]",
-                        pkg.popular ? "text-gold-light" : "text-gold-deep",
+                        pkg.popular ? "text-gold-light" : "text-gold",
                       )}
                     >
                       {pkg.duration}
@@ -58,7 +58,7 @@ export function Pricing() {
                     <h3
                       className={cn(
                         "mt-3 font-display text-3xl leading-none",
-                        pkg.popular ? "text-cream" : "text-forest-deep",
+                        pkg.popular ? "text-parchment" : "text-parchment",
                       )}
                     >
                       {pkg.name}
@@ -67,7 +67,7 @@ export function Pricing() {
                   <span
                     className={cn(
                       "font-display text-lg italic",
-                      pkg.popular ? "text-cream/25" : "text-forest/15",
+                      pkg.popular ? "text-parchment/45" : "text-gold/15",
                     )}
                   >
                     {String(index + 1).padStart(2, "0")}
@@ -77,7 +77,7 @@ export function Pricing() {
                 <p
                   className={cn(
                     "mt-2 text-sm leading-relaxed",
-                    pkg.popular ? "text-cream/60" : "text-muted",
+                    pkg.popular ? "text-parchment/78" : "text-muted",
                   )}
                 >
                   {pkg.tagline}
@@ -86,7 +86,7 @@ export function Pricing() {
                 <p
                   className={cn(
                     "mt-2 text-[13px] leading-relaxed",
-                    pkg.popular ? "text-cream/50" : "text-muted/80",
+                    pkg.popular ? "text-parchment/50" : "text-muted/90",
                   )}
                 >
                   {pkg.description}
@@ -95,13 +95,13 @@ export function Pricing() {
                 <div
                   className={cn(
                     "mt-6 flex flex-wrap items-baseline gap-2 border-y py-5",
-                    pkg.popular ? "border-cream/15" : "border-forest/10",
+                    pkg.popular ? "border-parchment/15" : "border-gold/15",
                   )}
                 >
                   <span
                     className={cn(
                       "text-[9px] font-medium uppercase tracking-[0.22em]",
-                      pkg.popular ? "text-cream/45" : "text-muted",
+                      pkg.popular ? "text-parchment/45" : "text-muted",
                     )}
                   >
                     Pricing
@@ -109,7 +109,7 @@ export function Pricing() {
                   <span
                     className={cn(
                       "font-display text-[1.7rem] leading-tight tracking-tight",
-                      pkg.popular ? "text-gold-light" : "text-forest-deep",
+                      pkg.popular ? "text-gold-light" : "text-parchment",
                     )}
                   >
                     {pkg.priceLabel}
@@ -122,7 +122,7 @@ export function Pricing() {
                       <span
                         className={cn(
                           "mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full",
-                          pkg.popular ? "bg-gold/20 text-gold-light" : "bg-gold/15 text-gold-deep",
+                          pkg.popular ? "bg-gold/20 text-gold-light" : "bg-forest/60 text-gold",
                         )}
                       >
                         <Check className="h-2.5 w-2.5" strokeWidth={2.2} />
@@ -130,7 +130,7 @@ export function Pricing() {
                       <span
                         className={cn(
                           "text-[13px] leading-snug",
-                          pkg.popular ? "text-cream/72" : "text-muted",
+                          pkg.popular ? "text-parchment/72" : "text-muted",
                         )}
                       >
                         {feature}
@@ -145,8 +145,8 @@ export function Pricing() {
                   className={cn(
                     "group mt-7 inline-flex w-full items-center justify-center gap-2 rounded-full px-5 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] transition-colors",
                     pkg.popular
-                      ? "bg-gold text-forest-deep hover:bg-gold-light"
-                      : "border border-forest/20 text-forest hover:border-forest hover:bg-forest hover:text-cream",
+                      ? "bg-forest text-parchment hover:bg-forest-mid"
+                      : "border border-gold/25 text-parchment hover:border-gold hover:bg-forest/30 hover:text-parchment",
                   )}
                 >
                   Choose this package
@@ -160,14 +160,14 @@ export function Pricing() {
           ))}
         </div>
 
-        <Reveal className="mt-10 overflow-hidden rounded-[1.5rem] border border-forest/10 bg-beige/55">
+        <Reveal className="mt-10 overflow-hidden rounded-[1.5rem] border border-gold/15 bg-beige/55">
           <div className="flex flex-col gap-6 p-6 sm:p-8 lg:flex-row lg:items-center lg:justify-between">
             <div className="max-w-2xl">
-              <p className="flex items-center gap-2 text-[9px] font-medium uppercase tracking-[0.28em] text-gold-deep">
+              <p className="flex items-center gap-2 text-[9px] font-medium uppercase tracking-[0.28em] text-gold">
                 <Sparkles className="h-3.5 w-3.5" strokeWidth={1.5} />
                 Little extras
               </p>
-              <h3 className="mt-2 font-display text-2xl text-forest-deep">Add to your appointment</h3>
+              <h3 className="mt-2 font-display text-2xl text-parchment">Add to your appointment</h3>
               <ul className="mt-4 flex flex-col gap-2 text-sm text-muted sm:flex-row sm:flex-wrap sm:gap-x-6">
                 {addOns.map((addOn) => (
                   <li key={addOn} className="flex items-start gap-2">
@@ -183,7 +183,7 @@ export function Pricing() {
               )}
               target="_blank"
               rel="noopener noreferrer"
-              className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-forest/25 bg-cream px-6 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-forest transition-colors hover:border-gold hover:text-gold-deep"
+              className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full border border-gold/25 bg-ivory px-6 py-3.5 text-[10px] font-medium uppercase tracking-[0.22em] text-parchment transition-colors hover:border-gold hover:text-gold-light"
             >
               <WhatsAppIcon className="h-4 w-4" />
               Ask for a custom quote
