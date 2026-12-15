@@ -50,14 +50,14 @@ export function About() {
                   <p className="text-[9px] font-medium uppercase tracking-[0.3em] text-gold-light">
                     The hand behind the art
                   </p>
-                  <p className="mt-1 font-display text-2xl text-parchment">{siteConfig.artist}</p>
+                  <p className="mt-1 font-display text-2xl text-cream">{siteConfig.artist}</p>
                 </div>
                 <CornerFlourish className="h-12 w-12 rotate-180 text-gold-light/70" />
               </div>
             </div>
 
-            <div className="absolute -bottom-10 right-3 max-w-[15rem] rounded-2xl border border-gold/25 bg-ivory px-5 py-4 shadow-card sm:-right-6">
-              <p className="font-script text-xl leading-tight text-parchment">A hobby that grew wings</p>
+            <div className="absolute -bottom-10 right-3 max-w-[15rem] rounded-2xl border border-gold/25 bg-cream px-5 py-4 shadow-card sm:-right-6">
+              <p className="font-script text-xl leading-tight text-forest-deep">A hobby that grew wings</p>
               <p className="mt-2 text-[9px] font-medium uppercase tracking-[0.22em] text-muted">
                 Est. 2018 · {siteConfig.city}
               </p>
@@ -95,7 +95,7 @@ export function About() {
             <Reveal delay={0.18}>
               <div className="mt-8 flex flex-wrap items-center gap-6">
                 <div>
-                  <p className="font-script text-3xl text-parchment">{siteConfig.artist}</p>
+                  <p className="font-script text-3xl text-forest-deep">{siteConfig.artist}</p>
                   <p className="mt-1 text-[9px] font-medium uppercase tracking-[0.28em] text-muted">
                     {siteConfig.role}
                   </p>
@@ -105,7 +105,7 @@ export function About() {
                   href={whatsappUrl(generalWhatsAppMessage())}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group inline-flex items-center gap-2 rounded-full border border-gold/25 px-5 py-3 text-[10px] font-medium uppercase tracking-[0.22em] text-parchment transition-colors hover:border-gold hover:text-gold-light"
+                  className="group inline-flex items-center gap-2 rounded-full border border-forest/20 px-5 py-3 text-[10px] font-medium uppercase tracking-[0.22em] text-forest transition-colors hover:border-gold hover:text-gold-deep"
                 >
                   <WhatsAppIcon className="h-4 w-4" />
                   Say hello on WhatsApp
@@ -132,17 +132,17 @@ export function About() {
               const Icon = iconMap[specialty.icon];
               return (
                 <Reveal key={specialty.title} delay={index * 0.06}>
-                  <article className="group relative h-full overflow-hidden rounded-[1.35rem] border border-gold/15 bg-ivory/80 p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold/40 hover:bg-beige hover:shadow-card">
+                  <article className="group relative h-full overflow-hidden rounded-[1.35rem] border border-forest/10 bg-cream/70 p-6 transition-all duration-500 hover:-translate-y-1 hover:border-gold/40 hover:bg-cream hover:shadow-card">
                     <span
                       className="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full border border-gold/10 transition-transform duration-700 group-hover:scale-125"
                       aria-hidden="true"
                     />
-                    <span className="grid h-11 w-11 place-items-center rounded-full border border-gold/30 bg-ivory text-gold transition-colors duration-500 group-hover:bg-forest group-hover:text-gold-light">
+                    <span className="grid h-11 w-11 place-items-center rounded-full border border-gold/30 bg-ivory text-gold-deep transition-colors duration-500 group-hover:bg-forest group-hover:text-gold-light">
                       <Icon className="h-5 w-5" strokeWidth={1.4} />
                     </span>
-                    <h3 className="mt-5 font-display text-2xl text-parchment">{specialty.title}</h3>
+                    <h3 className="mt-5 font-display text-2xl text-forest-deep">{specialty.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-muted">{specialty.description}</p>
-                    <div className="mt-5 flex items-center gap-2 text-[9px] font-medium uppercase tracking-[0.26em] text-gold opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+                    <div className="mt-5 flex items-center gap-2 text-[9px] font-medium uppercase tracking-[0.26em] text-gold-deep opacity-0 transition-opacity duration-500 group-hover:opacity-100">
                       <span className="h-px w-6 bg-gold/60" />
                       Available by appointment
                     </div>

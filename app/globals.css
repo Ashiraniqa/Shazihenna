@@ -5,25 +5,23 @@
   --font-body: var(--font-jost);
   --font-script: var(--font-pinyon);
 
-  /* Luxury palette */
-  --color-cream: #171b19; /* charcoal */
-  --color-ivory: #1d2220;
-  --color-beige: #232927;
-  --color-sand: #4a4a42;
-  --color-gold: #e8d285; /* champagne gold */
-  --color-gold-light: #f1e3a8;
-  --color-gold-deep: #e8d285;
-  --color-forest: #075442; /* deep emerald */
-  --color-forest-deep: #121817;
-  --color-forest-mid: #0a6a54;
-  --color-sage: #bccac2;
-  --color-ink: #f6f0e5; /* warm ivory */
-  --color-muted: #e6dccb;
-  --color-rose: #6f2a2a; /* wine red (subtle accents only) */
-  --color-parchment: #f6f0e5; /* warm ivory */
+  --color-cream: #faf5ea;
+  --color-ivory: #fefbf5;
+  --color-beige: #ede3d3;
+  --color-sand: #ddcba9;
+  --color-gold: #c3a05c;
+  --color-gold-light: #e7d3a8;
+  --color-gold-deep: #a5813e;
+  --color-forest: #0b3a2e;
+  --color-forest-deep: #05261d;
+  --color-forest-mid: #135341;
+  --color-sage: #6f8c7e;
+  --color-ink: #17241f;
+  --color-muted: #6e776f;
+  --color-rose: #cbb0a6;
 
-  --shadow-luxe: 0 30px 80px -40px rgba(0, 0, 0, 0.72);
-  --shadow-card: 0 18px 50px -30px rgba(0, 0, 0, 0.55);
+  --shadow-luxe: 0 30px 80px -40px rgba(5, 38, 29, 0.55);
+  --shadow-card: 0 18px 50px -30px rgba(5, 38, 29, 0.35);
 }
 
 :root {
@@ -46,7 +44,7 @@ body {
   color: var(--foreground);
   font-family: var(--font-body), sans-serif;
   font-weight: 300;
-  line-height: 1.7;
+  line-height: 1.6;
   letter-spacing: 0.01em;
   overflow-x: hidden;
 }
@@ -58,7 +56,6 @@ h4 {
   font-family: var(--font-display), serif;
   font-weight: 400;
   line-height: 1.05;
-  color: var(--color-parchment);
 }
 
 ::selection {
@@ -86,29 +83,29 @@ button,
 }
 
 ::-webkit-scrollbar-track {
-  background: #111716;
+  background: var(--color-beige);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #075442;
+  background: var(--color-forest);
   border-radius: 999px;
-  border: 2px solid #111716;
+  border: 2px solid var(--color-beige);
 }
 
 .henna-texture {
-  background-image: radial-gradient(circle at 1px 1px, rgba(232, 210, 133, 0.09) 1px, transparent 0);
+  background-image: radial-gradient(circle at 1px 1px, rgba(11, 58, 46, 0.09) 1px, transparent 0);
   background-size: 20px 20px;
 }
 
 .henna-grid {
   background-image:
-    linear-gradient(to right, rgba(232, 210, 133, 0.12) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(232, 210, 133, 0.12) 1px, transparent 1px);
+    linear-gradient(to right, rgba(195, 160, 92, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(195, 160, 92, 0.12) 1px, transparent 1px);
   background-size: 46px 46px;
 }
 
 .gold-text {
-  background: linear-gradient(100deg, #d8bf63 0%, #f6ebba 38%, #e8d285 62%, #d2b85a 100%);
+  background: linear-gradient(100deg, #a5813e 0%, #e7d3a8 38%, #c3a05c 62%, #8c6a2f 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

@@ -108,13 +108,13 @@ export const siteConfig = {
 };
 
 export const navLinks = [
-  { label: "About", href: "/about" },
-  { label: "Gallery", href: "/about/gallery" },
-  { label: "Pricing", href: "/pricing" },
-  { label: "Books", href: "/pricing/books" },
-  { label: "Offers", href: "/offers" },
-  { label: "FAQ", href: "/faq" },
-  { label: "Contact", href: "/contact" },
+  { label: "About", href: "#about" },
+  { label: "Gallery", href: "#gallery" },
+  { label: "Pricing", href: "#pricing" },
+  { label: "Books", href: "#books" },
+  { label: "Offers", href: "#offers" },
+  { label: "FAQ", href: "#faq" },
+  { label: "Contact", href: "#contact" },
 ];
 
 export const specialties = [

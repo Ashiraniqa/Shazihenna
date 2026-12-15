@@ -35,9 +35,9 @@ export function Faq() {
             />
 
             <Reveal delay={0.2}>
-              <div className="relative mt-9 max-w-md overflow-hidden rounded-[1.4rem] border border-gold/15 bg-ivory p-6 shadow-card">
+              <div className="relative mt-9 max-w-md overflow-hidden rounded-[1.4rem] border border-forest/10 bg-ivory p-6 shadow-card">
                 <CornerFlourish className="pointer-events-none absolute -right-4 -top-4 h-16 w-16 text-gold/30" />
-                <p className="font-script text-xl text-gold">Still deciding?</p>
+                <p className="font-script text-xl text-gold-deep">Still deciding?</p>
                 <p className="mt-2 text-sm leading-relaxed text-muted">
                   Send a message with your date and I will let you know what is possible.
                 </p>
@@ -45,7 +45,7 @@ export function Faq() {
                   href={whatsappUrl(generalWhatsAppMessage())}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-[9px] font-medium uppercase tracking-[0.2em] text-parchment transition-colors hover:bg-forest-mid"
+                  className="mt-5 inline-flex items-center gap-2 rounded-full bg-forest px-5 py-3 text-[9px] font-medium uppercase tracking-[0.2em] text-cream transition-colors hover:bg-forest-deep"
                 >
                   <WhatsAppIcon className="h-3.5 w-3.5" />
                   Ask {siteConfig.artist.split(" ")[0]} on WhatsApp
@@ -56,14 +56,14 @@ export function Faq() {
           </div>
 
           <Reveal delay={0.08}>
-            <div className="border-t border-gold/20">
+            <div className="border-t border-forest/15">
               {faqs.map((faq, index) => {
                 const isOpen = openIndex === index;
                 const panelId = `faq-panel-${index}`;
                 const buttonId = `faq-button-${index}`;
 
                 return (
-                  <div key={faq.question} className="border-b border-gold/20">
+                  <div key={faq.question} className="border-b border-forest/15">
                     <h3>
                       <button
                         type="button"
@@ -76,7 +76,7 @@ export function Faq() {
                         <span
                           className={cn(
                             "font-display text-sm transition-colors",
-                            isOpen ? "text-gold" : "text-gold/60",
+                            isOpen ? "text-gold-deep" : "text-gold-deep/45",
                           )}
                         >
                           {String(index + 1).padStart(2, "0")}
@@ -84,7 +84,7 @@ export function Faq() {
                         <span
                           className={cn(
                             "flex-1 font-display text-xl leading-snug transition-colors sm:text-[1.4rem]",
-                            "text-parchment",
+                            isOpen ? "text-forest-deep" : "text-forest/85 group-hover:text-forest-deep",
                           )}
                         >
                           {faq.question}
@@ -93,8 +93,8 @@ export function Faq() {
                           className={cn(
                             "grid h-8 w-8 shrink-0 place-items-center rounded-full border transition-all duration-300",
                             isOpen
-                              ? "rotate-45 border-gold bg-forest/60 text-gold"
-                              : "border-gold/25 text-parchment/72 group-hover:border-gold/60 group-hover:text-gold-light",
+                              ? "rotate-45 border-gold bg-gold/15 text-gold-deep"
+                              : "border-forest/20 text-forest/50 group-hover:border-gold/60 group-hover:text-gold-deep",
                           )}
                         >
                           <Plus className="h-3.5 w-3.5" strokeWidth={1.6} />
