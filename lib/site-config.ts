@@ -2,8 +2,6 @@ export type GalleryCategory =
   | "Bridal"
   | "Arabic"
   | "Traditional"
-  | "Minimal"
-  | "Modern"
   | "Party";
 
 export type PackageConfig = {
@@ -306,8 +304,6 @@ export const galleryCategories: ("All" | GalleryCategory)[] = [
   "Bridal",
   "Arabic",
   "Traditional",
-  "Minimal",
-  "Modern",
   "Party",
 ];
 
@@ -385,40 +381,28 @@ export const gallery: GalleryItemConfig[] = [
     category: "Traditional",
   },
   {
-    src: "/images/minimal-1.jpg",
-    alt: "Minimal henna tattoo on a hand with a decorative ring",
-    title: "A Single Vine",
-    category: "Minimal",
+    src: "/images/traditional-4.jpg",
+    alt: "Mughal-inspired traditional henna design by Shazi Henna",
+    title: "Mughal Grace",
+    category: "Traditional",
   },
   {
-    src: "/images/minimal-2.jpg",
-    alt: "Black and white photo of delicate henna on hands",
-    title: "Quiet Detail",
-    category: "Minimal",
+    src: "/images/traditional-5.jpg",
+    alt: "Detailed Mughal-style henna artwork by Shazi Henna",
+    title: "Royal Motifs",
+    category: "Traditional",
   },
   {
-    src: "/images/minimal-3.jpg",
-    alt: "Fine-line henna designs on hands",
-    title: "Fine Lines",
-    category: "Minimal",
+    src: "/images/traditional-6.jpg",
+    alt: "Traditional Mughal henna pattern by Shazi Henna",
+    title: "Heritage Detail",
+    category: "Traditional",
   },
   {
-    src: "/images/modern-1.jpg",
-    alt: "Intricate modern mehndi design on open hands",
-    title: "Modern Open Hands",
-    category: "Modern",
-  },
-  {
-    src: "/images/modern-2.jpg",
-    alt: "Grayscale henna tattoo photography",
-    title: "Monochrome Mehndi",
-    category: "Modern",
-  },
-  {
-    src: "/images/modern-3.jpg",
-    alt: "Henna artist applying a design on a woman's arm indoors",
-    title: "The Hand at Work",
-    category: "Modern",
+    src: "/images/traditional-7.jpg",
+    alt: "Hand-drawn Mughal traditional henna design by Shazi Henna",
+    title: "Courtly Bloom",
+    category: "Traditional",
   },
   {
     src: "/images/party-1.jpg",
@@ -436,6 +420,36 @@ export const gallery: GalleryItemConfig[] = [
     src: "/images/party-3.jpg",
     alt: "Bride and groom hands with henna and wedding rings",
     title: "Just Married",
+    category: "Party",
+  },
+  {
+    src: "/images/party-4.jpg",
+    alt: "Party henna design on hands by Shazi Henna",
+    title: "Party Glow",
+    category: "Party",
+  },
+  {
+    src: "/images/party-5.jpg",
+    alt: "Festive party mehndi design by Shazi Henna",
+    title: "Festive Hands",
+    category: "Party",
+  },
+  {
+    src: "/images/party-6.jpg",
+    alt: "Celebration henna design by Shazi Henna",
+    title: "Celebration Style",
+    category: "Party",
+  },
+  {
+    src: "/images/party-7.jpg",
+    alt: "Party occasion henna artwork by Shazi Henna",
+    title: "Occasion Ready",
+    category: "Party",
+  },
+  {
+    src: "/images/party-8.png",
+    alt: "Party henna design by Shazi Henna",
+    title: "Party Spark",
     category: "Party",
   },
 ];

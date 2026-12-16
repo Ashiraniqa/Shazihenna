@@ -171,7 +171,7 @@ export function Hero() {
                     Bridal bookings open
                   </p>
                 </div>
-                <p className="mt-1.5 text-[11px] text-muted">Spring & winter 2026</p>
+                <p className="mt-1.5 text-[11px] text-muted">2026-27 wedding season</p>
               </div>
             </Float>
 
