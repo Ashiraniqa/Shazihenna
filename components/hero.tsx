@@ -137,7 +137,7 @@ export function Hero() {
                   height={1650}
                   priority
                   sizes="(max-width: 1024px) 88vw, 44vw"
-                  className="h-[30rem] w-full object-cover object-center sm:h-[38rem] lg:h-[40rem] xl:h-[44rem]"
+                  className="h-[30rem] w-full object-cover object-[center_35%] sm:h-[38rem] lg:h-[40rem] xl:h-[44rem]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/60 via-transparent to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-6 sm:p-8">

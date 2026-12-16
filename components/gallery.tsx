@@ -99,18 +99,10 @@ export function Gallery() {
               >
                 <Image
                   src={item.src}
-                  alt=""
-                  aria-hidden="true"
-                  fill
-                  sizes="(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 32vw"
-                  className="scale-110 object-cover opacity-45 blur-xl transition-transform duration-700 ease-out group-hover:scale-[1.15]"
-                />
-                <Image
-                  src={item.src}
                   alt={item.alt}
                   fill
                   sizes="(max-width: 640px) 46vw, (max-width: 1024px) 46vw, 32vw"
-                  className="object-contain p-1.5 transition-transform duration-700 ease-out group-hover:scale-[1.02] sm:p-2"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
                 />
                 <span className="absolute inset-0 bg-gradient-to-t from-forest-deep/90 via-forest-deep/10 to-transparent opacity-90 transition-opacity duration-500 group-hover:opacity-100" />
                 <span className="absolute inset-0 bg-gold/0 transition-colors duration-500 group-hover:bg-gold/10" />
