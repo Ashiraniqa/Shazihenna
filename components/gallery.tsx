@@ -4,12 +4,11 @@ import Image from "next/image";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Camera } from "lucide-react";
 import { useState } from "react";
-import { InstagramIcon } from "@/components/brand-icons";
 import { GalleryLightbox } from "@/components/gallery-lightbox";
 import { Mandala } from "@/components/ui/ornaments";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { gallery, galleryCategories, siteConfig } from "@/lib/site-config";
+import { gallery, galleryCategories } from "@/lib/site-config";
 import { cn } from "@/lib/utils";
 
 export function Gallery() {
@@ -120,19 +119,6 @@ export function Gallery() {
             <Camera className="h-3.5 w-3.5 text-gold-light" strokeWidth={1.5} />
             A selection from recent appointments
           </p>
-          <a
-            href={siteConfig.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center gap-2 text-[10px] font-medium uppercase tracking-[0.22em] text-gold-light transition-colors hover:text-cream"
-          >
-            <InstagramIcon className="h-4 w-4" />
-            More on {siteConfig.instagramHandle}
-            <ArrowUpRight
-              className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
-              strokeWidth={1.5}
-            />
-          </a>
         </Reveal>
       </div>
 
