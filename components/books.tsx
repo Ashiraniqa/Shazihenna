@@ -1,80 +1,28 @@
+import Image from "next/image";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 import { WhatsAppIcon } from "@/components/brand-icons";
-import { Mandala, OrnamentDivider } from "@/components/ui/ornaments";
+import { OrnamentDivider } from "@/components/ui/ornaments";
 import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { books, siteConfig, type BookConfig } from "@/lib/site-config";
-import { bookOrderMessage, cn, formatPKR, whatsappUrl } from "@/lib/utils";
+import { bookOrderMessage, formatPKR, whatsappUrl } from "@/lib/utils";
 
-const coverStyles = {
-  emerald: {
-    background: "bg-gradient-to-br from-forest via-[#104b39] to-forest-deep",
-    text: "text-cream",
-    muted: "text-cream/55",
-    accent: "text-gold-light",
-    line: "border-gold-light/25",
-    ornament: "text-gold-light/45",
-  },
-  gold: {
-    background: "bg-gradient-to-br from-[#d8bd86] via-[#c3a05c] to-[#9d7a37]",
-    text: "text-forest-deep",
-    muted: "text-forest/55",
-    accent: "text-forest-deep",
-    line: "border-forest/20",
-    ornament: "text-forest/25",
-  },
-  rose: {
-    background: "bg-gradient-to-br from-[#e4d4cc] via-[#cbb0a6] to-[#a98b80]",
-    text: "text-forest-deep",
-    muted: "text-forest/55",
-    accent: "text-forest-deep",
-    line: "border-forest/20",
-    ornament: "text-forest/25",
-  },
-} as const;
-
-function BookCover({ book, index }: { book: BookConfig; index: number }) {
-  const style = coverStyles[book.cover];
-
+function BookCover({ book }: { book: BookConfig }) {
   return (
     <div className="relative mx-auto w-[76%] sm:w-[72%]">
       <div
         className="absolute -bottom-3 left-1 right-1 h-4 rounded-b-md bg-forest/20 blur-sm"
         aria-hidden="true"
       />
-      <div
-        className={cn(
-          "book-paper relative aspect-[3/4.35] overflow-hidden rounded-r-[6px] rounded-l-[3px] shadow-luxe transition-all duration-500 group-hover:-translate-y-2 group-hover:rotate-[-1.2deg]",
-          style.background,
-        )}
-      >
-        <div className={cn("absolute inset-2.5 border", style.line)} aria-hidden="true" />
+      <div className="relative aspect-[3/4.35] overflow-hidden rounded-r-[6px] rounded-l-[3px] border border-gold/15 bg-cream shadow-luxe transition-all duration-500 group-hover:-translate-y-2 group-hover:rotate-[-1.2deg]">
+        <Image
+          src={book.image}
+          alt={book.alt}
+          fill
+          sizes="(max-width: 640px) 70vw, (max-width: 1024px) 36vw, 420px"
+          className="object-cover"
+        />
         <div className="absolute inset-y-0 left-0 w-2.5 book-spine" aria-hidden="true" />
-
-        <div className="relative flex h-full flex-col px-6 py-7 text-center sm:px-7 sm:py-8">
-          <p className={cn("text-[6px] font-medium uppercase tracking-[0.42em]", style.accent)}>
-            {siteConfig.name}
-          </p>
-          <div className={cn("mx-auto mt-3 h-px w-8", style.line, "border-t")} />
-
-          <div className="mt-auto mb-auto py-4">
-            <Mandala className={cn("mx-auto h-24 w-24", style.ornament)} opacity={0.9} />
-            <h3 className={cn("mt-3 font-display text-[1.55rem] leading-[1.02] sm:text-3xl", style.text)}>
-              {book.title}
-            </h3>
-            <p className={cn("mt-2 font-script text-lg leading-none", style.accent)}>{book.subtitle}</p>
-          </div>
-
-          <div className="mt-auto">
-            <div className={cn("mx-auto mb-3 h-px w-10 border-t", style.line)} />
-            <p className={cn("text-[6px] font-medium uppercase tracking-[0.3em]", style.muted)}>
-              Design Ledger · Vol. {String(index + 1).padStart(2, "0")}
-            </p>
-            <p className={cn("mt-1 text-[6px] font-medium uppercase tracking-[0.3em]", style.muted)}>
-              {book.pages} pages · Printed edition
-            </p>
-          </div>
-        </div>
       </div>
       <div className="absolute right-[1px] top-2 bottom-2 w-[3px] paper-edge" aria-hidden="true" />
     </div>
@@ -102,7 +50,7 @@ export function Books() {
           {books.map((book, index) => (
             <Reveal key={book.id} delay={index * 0.08}>
               <article className="group flex h-full flex-col text-center">
-                <BookCover book={book} index={index} />
+                <BookCover book={book} />
 
                 <div className="mt-8 flex flex-1 flex-col">
                   <p className="text-[9px] font-medium uppercase tracking-[0.28em] text-gold-deep">

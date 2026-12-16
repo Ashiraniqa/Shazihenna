@@ -25,7 +25,8 @@ export type BookConfig = {
   description: string;
   price: number;
   pages: number;
-  cover: "emerald" | "gold" | "rose";
+  image: string;
+  alt: string;
 };
 
 export type OfferConfig = {
@@ -277,24 +278,26 @@ export const bookingConfig = {
 
 export const books: BookConfig[] = [
   {
-    id: "bridal-ledger",
-    title: "The Bridal Ledger",
-    subtitle: "52 heirloom compositions",
+    id: "henna-book-volume-1",
+    title: "Henna Book Volume 1",
+    subtitle: "Hand-drawn henna designs",
     description:
-      "A full-length bridal collection: palms, wrists, forearms and feet, with composition notes and placement guides.",
-    price: 2800,
+      "A printed collection of hand-drawn motifs, made for practice, inspiration and building your own signature style.",
+    price: 1600,
     pages: 52,
-    cover: "emerald",
+    image: "/images/henna-book-volume-1.jpeg",
+    alt: "Henna Book Volume 1 cover by Shazi Henna",
   },
   {
-    id: "mughal-garden",
-    title: "Mughal Garden",
-    subtitle: "40 courtly motifs",
+    id: "henna-book-volume-2",
+    title: "Henna Book Volume 2",
+    subtitle: "Hand-drawn henna designs",
     description:
-      "Arches, jaali panels and floral borders inspired by Mughal architecture, drawn for hand and foot placement.",
-    price: 2400,
+      "A printed collection of hand-drawn motifs, made for practice, inspiration and building your own signature style.",
+    price: 1700,
     pages: 40,
-    cover: "gold",
+    image: "/images/henna-book-volume-2.jpeg",
+    alt: "Henna Book Volume 2 cover by Shazi Henna",
   },
 ];
 
