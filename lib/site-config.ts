@@ -405,24 +405,6 @@ export const gallery: GalleryItemConfig[] = [
     category: "Traditional",
   },
   {
-    src: "/images/party-1.jpg",
-    alt: "Children displaying henna tattoos on their hands",
-    title: "Little Celebrations",
-    category: "Party",
-  },
-  {
-    src: "/images/party-2.jpg",
-    alt: "Henna-tattooed hands wrapped in decorative lights",
-    title: "Festival Lights",
-    category: "Party",
-  },
-  {
-    src: "/images/party-3.jpg",
-    alt: "Bride and groom hands with henna and wedding rings",
-    title: "Just Married",
-    category: "Party",
-  },
-  {
     src: "/images/party-4.jpg",
     alt: "Party henna design on hands by Shazi Henna",
     title: "Party Glow",
