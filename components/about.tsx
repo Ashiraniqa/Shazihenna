@@ -42,7 +42,7 @@ export function About() {
                 width={1600}
                 height={1067}
                 sizes="(max-width: 1024px) 88vw, 42vw"
-                className="h-[22rem] w-full object-cover sm:h-[28rem] lg:h-[32rem]"
+                className="h-[22rem] w-full object-cover object-[center_30%] sm:h-[28rem] lg:h-[32rem]"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-forest-deep/45 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between">

@@ -101,8 +101,8 @@ export const siteConfig = {
     "Mughal Motifs",
     "Arabic Design",
     "Party Henna",
-    "Traditional",
-    "Modern Minimal",
+    "Mughal Art",
+    "Natural Henna",
   ],
 };
 
@@ -136,16 +136,6 @@ export const specialties = [
     title: "Arabian Designs",
     description: "Bold floral trails, negative space and flowing lines on hands and feet.",
     icon: "sparkles" as const,
-  },
-  {
-    title: "Traditional",
-    description: "Classic Pakistani motifs, paisleys and dense fill work, drawn by hand.",
-    icon: "leaf" as const,
-  },
-  {
-    title: "Modern Minimal",
-    description: "Fine-line vines, delicate cuffs and understated designs for everyday wear.",
-    icon: "palette" as const,
   },
 ];
 
@@ -231,12 +221,12 @@ export const packages: PackageConfig[] = [
     id: "palm-design",
     name: "Palm Design",
     tagline: "Classic bridal palms",
-    description: "Palm design is PKR 6,000.",
-    price: 6000,
-    priceLabel: "PKR 6,000",
+    description: "Palm design is PKR 5,000.",
+    price: 5000,
+    priceLabel: "PKR 5,000",
     duration: "60 – 90 minutes",
     features: [
-      "Palm design — PKR 6,000",
+      "Palm design — PKR 5,000",
       "Classic bridal palm composition",
       "Detailed motif and fill work",
       "Complimentary touch-up paste",
@@ -443,7 +433,7 @@ export const offers: OfferConfig[] = [
     description:
       "Complimentary design consultation and a small trial swatch with every bridal booking this season.",
     tag: "Bridal season",
-    code: "BRIDE2026",
+    code: "BRIDE2027",
     icon: "crown",
   },
   {
@@ -454,15 +444,6 @@ export const offers: OfferConfig[] = [
     tag: "Duo offer",
     code: "DUO15",
     icon: "users",
-  },
-  {
-    id: "eid-glow",
-    title: "Eid Glow",
-    description:
-      "A complimentary touch-up paste sachet with every Eid-week booking, so your henna stays rich for the celebrations.",
-    tag: "Eid week",
-    code: "EIDGLOW",
-    icon: "sparkles",
   },
 ];
 
